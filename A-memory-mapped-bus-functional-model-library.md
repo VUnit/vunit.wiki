@@ -2,7 +2,7 @@
 The purpose of the library is to provide a convenient way to interact with a device under test using any memory mapped bus protocol. The library will consist of several parts:
 
 1. A general API to read and write data to an address space.
-2. A memory model where data can read and written.
+2. A memory model where data can be allocated, read and written.
 3. Bus transactors for translation between general read/write commands on the API to actual bus signaling such as AXI or XILINX BRAM interface.
   
 # Read/Write API
