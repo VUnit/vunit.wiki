@@ -1,0 +1,1 @@
+The purpose of this page is to be a design description of a new memory mapped bus functional model library.
